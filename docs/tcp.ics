@@ -127,6 +127,15 @@ URL:https://www.actc.org.ar/tcp/calendario
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20260101T000000Z
+UID:tcp-2026-15@actc-cal
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+SUMMARY:TC Pista · Fecha 15 — La Plata
+LOCATION:Autódromo Roberto José Mouras\, La Plata\, Buenos Aires
+URL:https://www.actc.org.ar/tcp/calendario
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260101T000000Z
 UID:tcp-20260912-clasificación@actc-cal
 DTSTART:20260912T190900Z
 DTEND:20260912T194300Z
@@ -160,45 +169,5 @@ DTEND:20260913T134000Z
 SUMMARY:TC Pista · Series
 LOCATION:Autodromo Rosendo Hernández- San Luis\, San Luis\, San Luís
 URL:https://www.actc.org.ar/cronogramas/cmtdbcp9d00tvvk7w7vngzs3l
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20260101T000000Z
-UID:tcp-20261205-clasificación@actc-cal
-DTSTART:20261205T190900Z
-DTEND:20261205T194300Z
-SUMMARY:TC Pista · Clasificación (estimado)
-LOCATION:Autódromo Roberto José Mouras\, La Plata\, Buenos Aires
-URL:https://www.actc.org.ar/tcp/calendario
-STATUS:TENTATIVE
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20260101T000000Z
-UID:tcp-20261205-entrenamientos@actc-cal
-DTSTART:20261205T122500Z
-DTEND:20261205T160000Z
-SUMMARY:TC Pista · Entrenamientos (estimado)
-LOCATION:Autódromo Roberto José Mouras\, La Plata\, Buenos Aires
-URL:https://www.actc.org.ar/tcp/calendario
-STATUS:TENTATIVE
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20260101T000000Z
-UID:tcp-20261206-final@actc-cal
-DTSTART:20261206T155500Z
-DTEND:20261206T163500Z
-SUMMARY:TC Pista · Final — La Plata (estimado)
-LOCATION:Autódromo Roberto José Mouras\, La Plata\, Buenos Aires
-URL:https://www.actc.org.ar/tcp/calendario
-STATUS:TENTATIVE
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20260101T000000Z
-UID:tcp-20261206-series@actc-cal
-DTSTART:20261206T130500Z
-DTEND:20261206T134000Z
-SUMMARY:TC Pista · Series (estimado)
-LOCATION:Autódromo Roberto José Mouras\, La Plata\, Buenos Aires
-URL:https://www.actc.org.ar/tcp/calendario
-STATUS:TENTATIVE
 END:VEVENT
 END:VCALENDAR
